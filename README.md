@@ -1,2 +1,2 @@
 # first
-This is smy first Git Repository.
+This is my first Git Repository.
